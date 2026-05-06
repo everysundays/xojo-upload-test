@@ -1,0 +1,14 @@
+Type=Web2
+RBProjectVersion=2025.031
+MinIDEVersion=20200200
+OrigIDEVersion=20250301
+Class=App;App.xojo_code;&h7A010000;&h0000000000000000;false
+WebSession=Session;Session.xojo_code;&h7A0100FF;&h0000000000000000;false
+WebView=LoginPage;LoginPage.xojo_code;&h7A0103FC;&h0000000000000000;false
+BuildSteps=Build Automation;Build Automation.xojo_code;&h7A0101FE;&h0000000000000000;false
+DefaultWindow=LoginPage
+IsWebProject=True
+WebDebugPort=8080
+WebLaunchBrowser=True
+DarkMode=False
+HiDPI=True
